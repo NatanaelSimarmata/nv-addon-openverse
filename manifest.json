@@ -1,7 +1,7 @@
 {
   "id": "nv.novarion.addon.openverse",
   "name": "Openverse (CC / domain publik)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NovarioN",
   "description": "Audio berlisensi CC dari Freesound/Jamendo/Wikimedia/ccMixter. Mayoritas MP3/OGG.",
   "resources": [
