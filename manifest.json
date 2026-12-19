@@ -1,0 +1,72 @@
+{
+  "id": "nv.novarion.addon.openverse",
+  "name": "Openverse (CC / domain publik)",
+  "version": "1.0.0",
+  "author": "NovarioN",
+  "description": "Audio berlisensi CC dari Freesound/Jamendo/Wikimedia/ccMixter. Mayoritas MP3/OGG.",
+  "resources": [
+    "search",
+    "stream"
+  ],
+  "allowDownloads": 1,
+  "qualityValues": [
+    "master",
+    "hires",
+    "lossless",
+    "high",
+    "low"
+  ],
+  "qualityLabels": [
+    "Master (DSD / 32-bit / >=352 kHz)",
+    "Hi-Res (24-bit)",
+    "Lossless CD (16-bit/44.1 kHz)",
+    "Lossy tinggi (192-320 kbps)",
+    "Lossy rendah (96-128 kbps)"
+  ],
+  "settings": [
+    {
+      "key": "quality",
+      "default": "master",
+      "options": [
+        {
+          "value": "master",
+          "label": "Master (DSD / 32-bit / >=352 kHz)"
+        },
+        {
+          "value": "hires",
+          "label": "Hi-Res (24-bit)"
+        },
+        {
+          "value": "lossless",
+          "label": "Lossless CD (16-bit/44.1 kHz)"
+        },
+        {
+          "value": "high",
+          "label": "Lossy tinggi (192-320 kbps)"
+        },
+        {
+          "value": "low",
+          "label": "Lossy rendah (96-128 kbps)"
+        }
+      ]
+    },
+    {
+      "key": "license",
+      "default": "cc0,by,by-sa,pdm",
+      "options": [
+        {
+          "value": "cc0,by,by-sa,pdm",
+          "label": "CC0 + BY + BY-SA + domain publik"
+        },
+        {
+          "value": "cc0,pdm",
+          "label": "Hanya CC0 / domain publik"
+        },
+        {
+          "value": "cc0,by,by-sa,by-nc,pdm",
+          "label": "Termasuk BY-NC"
+        }
+      ]
+    }
+  ]
+}

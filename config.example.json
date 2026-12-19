@@ -1,0 +1,12 @@
+{
+  "port": 8789,
+  "host": "0.0.0.0",
+  "public_base": "",
+  "token": "",
+  "ov_token": "",
+  "ov_license": "cc0,by,by-sa,pdm",
+  "ov_page_size": 20,
+  "ov_verify": 4,
+  "ov_timeout": 8.0,
+  "lossless_first": true
+}
